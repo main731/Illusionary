@@ -1,0 +1,51 @@
+.plugins {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.page-header {
+  margin-bottom: 32px;
+}
+
+.page-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  background: linear-gradient(90deg, #ff0044, #00ffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.page-header p {
+  font-size: 14px;
+  color: #b0b0b0;
+}
+
+.placeholder-card {
+  background: linear-gradient(135deg, rgba(255, 0, 68, 0.05) 0%, rgba(0, 255, 255, 0.05) 100%);
+  border: 1px solid rgba(255, 0, 68, 0.2);
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.placeholder-card p {
+  font-size: 16px;
+  color: #ffffff;
+  margin: 8px 0;
+}
+
+.placeholder-card p:last-child {
+  color: #b0b0b0;
+  font-size: 14px;
+}
